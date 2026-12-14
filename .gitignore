@@ -8,3 +8,5 @@ __pycache__/
 data/private/
 data/raw_restricted/
 exports/
+.env.*
+!.env.example
