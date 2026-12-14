@@ -1,0 +1,4 @@
+district,block,village,village_code,agricultural_acres,forest_acres,barren_acres,residential_acres,water_acres,other_acres,data_source,verification_status,last_updated
+Ranchi,Example Block,Example Village A,DEMO001,250,100,50,50,20,30,fictional_demo,unverified,2026-12-14
+Khunti,Example Block,Example Village B,DEMO002,180,150,70,30,15,25,fictional_demo,unverified,2026-12-14
+Gumla,Example Block,Example Village C,DEMO003,300,80,40,60,20,40,fictional_demo,unverified,2026-12-14
